@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Arthur+(call+me+Ramos)+%F0%9F%91%8B;Front+End+%7C+Back+End+%7C+Mobile;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Node.js;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Arthur+(call+me+Ramos)+%F0%9F%91%8B;Front+End+%7C+Back+End+%7C+Mobile;React+%C2%B7+React+Native+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Node.js;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 </div>
 
@@ -11,13 +11,14 @@
 - 🏢 Software Engineer II at **CIT SENAI** (Innovation and Technology Center)
 - 🎓 B.Sc. in Information Systems from **UFMG** (Federal University of Minas Gerais)
 - 📍 Belo Horizonte, Brazil
-- 💡 Favorite areas: **Front End, Back End, Mobile Development and Cybersecurity**
+- 💼 Open to full-time (CLT) roles, remote or in Belo Horizonte
+- 💡 Favorite areas: **Front End, Back End and Mobile Development**
 
 ### 🛠️ Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,cs,dart,html,css,react,nextjs,redux,vue,nuxtjs,flutter,nodejs,express,nestjs,dotnet,graphql,postgres,mongodb,sqlite,java,tailwind,jest,vitest,docker,kubernetes,git,github,gitlab,bitbucket,vscode,figma&perline=10" />
+    <img src="https://skillicons.dev/icons?i=ts,nextjs,react,redux,dotnet,nodejs,express,postgres,mongodb,jest,vitest,githubactions,vercel,figma&perline=7" />
   </a>
 </p>
 
@@ -58,7 +59,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arthur6890&style=for-the-badge&color=36BCF7&label=Profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=Arthur6890&style=for-the-badge&color=FF4F9A&label=Profile+views" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
