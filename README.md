@@ -8,7 +8,7 @@
 
 ### 👨‍💻 About me
 
-- 🏢 Software Engineer at **[FIEMG](https://www.fiemg.com.br/)**
+- 🏢 Software Engineer II at **CIT SENAI** (Innovation and Technology Center)
 - 🎓 B.Sc. in Information Systems from **UFMG** (Federal University of Minas Gerais)
 - 📍 Belo Horizonte, Brazil
 - 💡 Favorite areas: **Front End, Back End, Mobile Development and Cybersecurity**
@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,redux,vue,nuxtjs,flutter,nodejs,express,nestjs,graphql,postgres,mongodb,java,tailwind,docker,kubernetes,git,github,gitlab,vscode,figma&perline=9" />
+    <img src="https://skillicons.dev/icons?i=ts,js,cs,dart,html,css,react,nextjs,redux,vue,nuxtjs,flutter,nodejs,express,nestjs,dotnet,graphql,postgres,mongodb,sqlite,java,tailwind,jest,vitest,docker,kubernetes,git,github,gitlab,bitbucket,vscode,figma&perline=10" />
   </a>
 </p>
 
@@ -51,7 +51,7 @@
 ### 📫 Let's connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/arthur-ramos-b09093177" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/arthur-ramos-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:arthur.ramos.amaral@hotmail.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
   <a href="https://www.instagram.com/arthur_ramos_1/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
