@@ -51,6 +51,7 @@
 ### 📫 Let's connect
 
 <p align="center">
+  <a href="https://arthurramosdev.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF4F9A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://linkedin.com/in/arthur-ramos-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:arthur.ramos.amaral@hotmail.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
   <a href="https://www.instagram.com/arthur_ramos_1/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
