@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,nextjs,react,redux,dotnet,nodejs,express,postgres,mongodb,jest,vitest,githubactions,vercel,figma&perline=7" />
+    <img src="https://skillicons.dev/icons?i=ts,js,cs,dart,html,css,react,nextjs,redux,vue,nuxtjs,flutter,nodejs,express,nestjs,dotnet,graphql,postgres,mongodb,sqlite,java,tailwind,jest,vitest,docker,kubernetes,git,github,gitlab,bitbucket,vscode,figma&perline=10" />
   </a>
 </p>
 
